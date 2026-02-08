@@ -1,0 +1,46 @@
+# Test Configuration
+spring:
+  application:
+    name: kafka-producer-library-test
+
+kafka:
+  producer:
+    bootstrap-servers: localhost:9092
+    batch-size: 16384
+    linger-ms: 1
+    buffer-memory: 33554432
+    acks: all
+    retries: 1
+    enable-idempotence: true
+    max-in-flight-requests: 5
+    compression-type: none
+    request-timeout-ms: 5000
+    delivery-timeout-ms: 10000
+    
+    virtual-threads:
+      enabled: true
+    
+    retry:
+      max-attempts: 2
+      initial-backoff-ms: 50
+      max-backoff-ms: 1000
+      multiplier: 2.0
+    
+    circuit-breaker:
+      enabled: true
+      failure-rate-threshold: 50
+      sliding-window-size: 5
+      minimum-number-of-calls: 3
+      wait-duration-in-open-state-ms: 5000
+      permitted-number-of-calls-in-half-open-state: 2
+    
+    dlq:
+      enabled: true
+      topic-suffix: .dlq
+
+logging:
+  level:
+    root: WARN
+    com.skylab.kafka: DEBUG
+    org.apache.kafka: WARN
+    org.springframework.kafka: WARN

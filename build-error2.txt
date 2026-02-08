@@ -1,0 +1,47 @@
+﻿> Task :compileJava FAILED
+gradle : 
+At line:1 char:142
++ ... .1\bin;$env:JAVA
+_HOME\bin;$env:PATH"; 
+gradle compileJava 
+2>&1 | Out-F ...
++                     
+                      
+~~~~~~~~~~~~~~~~~~~~~~
+~
+    + CategoryInfo    
+          : NotSpeci  
+  fied: (:String) [   
+ ], RemoteExceptio    
+n
+    + FullyQualifiedE 
+   rrorId : NativeCo  
+  mmandError
+ 
+FAILURE: Build failed 
+with an exception.
+
+* What went wrong:
+Execution failed for 
+task ':compileJava'.
+> java.lang.ExceptionI
+nInitializerError
+
+* Try:
+> Run with 
+--stacktrace option 
+to get the stack 
+trace.
+> Run with --info or 
+--debug option to get 
+more log output.
+> Run with --scan to 
+get full insights 
+from a Build Scan 
+(powered by 
+Develocity).
+> Get more help at htt
+ps://help.gradle.org.
+
+BUILD FAILED in 4s
+1 actionable task: 1 executed

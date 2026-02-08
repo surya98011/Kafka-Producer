@@ -1,0 +1,125 @@
+﻿
+> Task :compileJava
+gradle : 
+C:\Users\SURYA KANT PA
+NDEY\.gemini\antigravi
+ty\playground\vector-s
+kylab\src\main\java\co
+m\skylab\kafka\core\Ba
+tchKafkaProducer.java:
+133: error: 
+incompatible types: 
+cannot infer type 
+arguments for 
+BatchItem<>
+At line:1 char:142
++ ... .1\bin;$env:JAVA
+_HOME\bin;$env:PATH"; 
+gradle compileJava 
+2>&1 | Out-F ...
++                     
+                      
+~~~~~~~~~~~~~~~~~~~~~~
+~
+    + CategoryInfo    
+          : NotSpeci  
+  fied: (C:\Users\S   
+ URYA ...for Batch    
+Item<>:String) []    
+, RemoteException
+    + FullyQualifiedE 
+   rrorId : NativeCo  
+  mmandError
+ 
+        getBatchQueue(
+topic).add(new 
+BatchItem<>(key, 
+value, future));
+                      
+                      
+  ^
+    reason: inference 
+variable V#1 has 
+incompatible equality 
+constraints Object,V#2
+  where V#1,V#2 are 
+type-variables:
+    V#1 extends 
+Object declared in 
+record BatchItem
+    V#2 extends 
+Object declared in 
+method <V#2>addWithFut
+ure(String,String,V#2)
+Note: Some messages 
+have been simplified; 
+recompile with 
+-Xdiags:verbose to 
+get full output
+1 error
+
+> Task :compileJava FAILED
+
+[Incubating] Problems report is available at: file:///C:/Users/SURYA%20KANT%20PANDEY/.gemini/antigravity/playground/vector-skylab/build/reports/problems/problems-report.html
+
+FAILURE: Build failed 
+with an exception.
+
+* What went wrong:
+Execution failed for 
+task ':compileJava'.
+> Compilation failed; 
+see the compiler 
+output below.
+  C:\Users\SURYA KANT 
+PANDEY\.gemini\antigra
+vity\playground\vector
+-skylab\src\main\java\
+com\skylab\kafka\core\
+BatchKafkaProducer.jav
+a:133: error: 
+incompatible types: 
+cannot infer type 
+arguments for 
+BatchItem<>
+          getBatchQueu
+e(topic).add(new 
+BatchItem<>(key, 
+value, future));
+                      
+                      
+    ^
+      reason: 
+inference variable 
+V#1 has incompatible 
+equality constraints 
+Object,V#2
+    where V#1,V#2 are 
+type-variables:
+      V#1 extends 
+Object declared in 
+record BatchItem
+      V#2 extends 
+Object declared in 
+method <V#2>addWithFut
+ure(String,String,V#2)
+  Note: Some messages 
+have been simplified; 
+recompile with 
+-Xdiags:verbose to 
+get full output
+  1 error
+
+* Try:
+> Check your code and 
+dependencies to fix 
+the compilation 
+error(s)
+> Run with --scan to 
+get full insights 
+from a Build Scan 
+(powered by 
+Develocity).
+
+BUILD FAILED in 5s
+1 actionable task: 1 executed

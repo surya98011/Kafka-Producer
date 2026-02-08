@@ -1,0 +1,61 @@
+﻿> Task :compileJava FAILED
+
+[Incubating] Problems report is available at: file:///C:/Users/SURYA%20KANT%20PANDEY/.gemini/antigravity/playground/vector-skylab/build/reports/problems/problems-report.html
+gradle : 
+At line:1 char:142
++ ... .1\bin;$env:JAVA
+_HOME\bin;$env:PATH"; 
+gradle compileJava 
+2>&1 | Out-F ...
++                     
+                      
+~~~~~~~~~~~~~~~~~~~~~~
+~
+    + CategoryInfo    
+          : NotSpeci  
+  fied: (:String) [   
+ ], RemoteExceptio    
+n
+    + FullyQualifiedE 
+   rrorId : NativeCo  
+  mmandError
+ 
+FAILURE: Build failed 
+with an exception.
+
+* What went wrong:
+Execution failed for 
+task ':compileJava'.
+> Failed to notify 
+dependency resolution 
+listener.
+   > 'java.util.Set or
+g.gradle.api.artifacts
+.LenientConfiguration.
+getArtifacts(org.gradl
+e.api.specs.Spec)'
+
+* Try:
+> Run with 
+--stacktrace option 
+to get the stack 
+trace.
+> Run with --info or 
+--debug option to get 
+more log output.
+> Run with --scan to 
+get full insights 
+from a Build Scan 
+(powered by 
+Develocity).
+> Get more help at htt
+ps://help.gradle.org.
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.3.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 3s
+1 actionable task: 1 executed

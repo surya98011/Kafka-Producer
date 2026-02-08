@@ -1,0 +1,66 @@
+﻿
+> > java.lang.Exceptio
+nInInitializerError
+  System.Management.Au
+tomation.RemoteExcepti
+on
+  * Try:
+  > Run with --info 
+or --debug option to 
+get more log output.
+> Caused by: java.lang
+.RuntimeException: jav
+a.lang.ExceptionInInit
+ializerError
+  	at org.gradle.inter
+nal.compiler.java.Incr
+ementalCompileTask.cal
+l(IncrementalCompileTa
+sk.java:92)
+  	at org.gradle.api.i
+nternal.tasks.compile.
+AnnotationProcessingCo
+mpileTask.call(Annotat
+ionProcessingCompileTa
+sk.java:94)
+  	at org.gradle.api.i
+nternal.tasks.compile.
+ResourceCleaningCompil
+ationTask.call(Resourc
+eCleaningCompilationTa
+sk.java:57)
+> Caused by: java.lang
+.ExceptionInInitialize
+rError
+  	at lombok.javac.apt
+.LombokProcessor.place
+PostCompileAndDontMake
+ForceRoundDummiesHook(
+LombokProcessor.java:1
+74)
+  	at lombok.javac.apt
+.LombokProcessor.init(
+LombokProcessor.java:9
+6)
+  	at lombok.core.Anno
+tationProcessor$JavacD
+escriptor.want(Annotat
+ionProcessor.java:160)
+> Caused by: java.lang
+.NoSuchFieldException:
+ com.sun.tools.javac.c
+ode.TypeTag :: UNKNOWN
+  	at lombok.permit.Pe
+rmit.getField(Permit.j
+ava:144)
+  	at lombok.javac.Jav
+acTreeMaker$Schroeding
+erType.getFieldCached(
+JavacTreeMaker.java:17
+1)
+  	at lombok.javac.Jav
+acTreeMaker$TypeTag.ty
+peTag(JavacTreeMaker.j
+ava:259)
+
+

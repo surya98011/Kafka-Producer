@@ -1,0 +1,1019 @@
+﻿> Task :compileJava UP-TO-DATE
+> Task :processResources UP-TO-DATE
+> Task :classes UP-TO-DATE
+
+> Task :compileTestJava
+gradle : 
+C:\Users\SURYA KANT PA
+NDEY\.gemini\antigravi
+ty\playground\vector-s
+kylab\src\test\java\co
+m\skylab\kafka\core\As
+yncKafkaProducerServic
+eTest.java:245: 
+error: reference to 
+SendResult is 
+ambiguous
+At line:1 char:142
++ ... in;$env:JAVA_HOM
+E\bin;$env:PATH"; 
+gradle 
+compileTestJava 2>&1 
+| Out-F ...
++                     
+                  ~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+~
+    + CategoryInfo    
+          : NotSpeci  
+  fied: (C:\Users\S   
+ URYA ...lt is amb    
+iguous:String) []    
+, RemoteException
+    + FullyQualifiedE 
+   rrorId : NativeCo  
+  mmandError
+ 
+    private 
+SendResult<String, 
+Object> 
+createMockSendResult(
+            ^
+  both record com.skyl
+ab.kafka.model.SendRes
+ult in com.skylab.kafk
+a.model and class org.
+springframework.kafka.
+support.SendResult in 
+org.springframework.ka
+fka.support match
+C:\Users\SURYA KANT PA
+NDEY\.gemini\antigravi
+ty\playground\vector-s
+kylab\src\test\java\co
+m\skylab\kafka\core\As
+yncKafkaProducerServic
+eTest.java:17: error: 
+a type with the same 
+simple name is 
+already defined by 
+the 
+single-type-import of 
+SendResult
+import org.springframe
+work.kafka.support.Sen
+dResult;
+^
+C:\Users\SURYA KANT PA
+NDEY\.gemini\antigravi
+ty\playground\vector-s
+kylab\src\test\java\co
+m\skylab\kafka\core\As
+yncKafkaProducerServic
+eTest.java:62: error: 
+reference to 
+SendResult is 
+ambiguous
+        
+SendResult<String, 
+Object> 
+mockSendResult = creat
+eMockSendResult(topic,
+ 0, 100L, key, value);
+        ^
+  both record com.skyl
+ab.kafka.model.SendRes
+ult in com.skylab.kafk
+a.model and class org.
+springframework.kafka.
+support.SendResult in 
+org.springframework.ka
+fka.support match
+C:\Users\SURYA KANT PA
+NDEY\.gemini\antigravi
+ty\playground\vector-s
+kylab\src\test\java\co
+m\skylab\kafka\core\As
+yncKafkaProducerServic
+eTest.java:63: error: 
+reference to 
+SendResult is 
+ambiguous
+        CompletableFut
+ure<SendResult<String,
+ Object>> future = Com
+pletableFuture.complet
+edFuture(mockSendResul
+t);
+                      
+    ^
+  both record com.skyl
+ab.kafka.model.SendRes
+ult in com.skylab.kafk
+a.model and class org.
+springframework.kafka.
+support.SendResult in 
+org.springframework.ka
+fka.support match
+C:\Users\SURYA KANT PA
+NDEY\.gemini\antigravi
+ty\playground\vector-s
+kylab\src\test\java\co
+m\skylab\kafka\core\As
+yncKafkaProducerServic
+eTest.java:84: error: 
+reference to 
+SendResult is 
+ambiguous
+        
+SendResult<String, 
+Object> 
+mockSendResult = creat
+eMockSendResult(topic,
+ 0, 101L, null, 
+value);
+        ^
+  both record com.skyl
+ab.kafka.model.SendRes
+ult in com.skylab.kafk
+a.model and class org.
+springframework.kafka.
+support.SendResult in 
+org.springframework.ka
+fka.support match
+C:\Users\SURYA KANT PA
+NDEY\.gemini\antigravi
+ty\playground\vector-s
+kylab\src\test\java\co
+m\skylab\kafka\core\As
+yncKafkaProducerServic
+eTest.java:85: error: 
+reference to 
+SendResult is 
+ambiguous
+        CompletableFut
+ure<SendResult<String,
+ Object>> future = Com
+pletableFuture.complet
+edFuture(mockSendResul
+t);
+                      
+    ^
+  both record com.skyl
+ab.kafka.model.SendRes
+ult in com.skylab.kafk
+a.model and class org.
+springframework.kafka.
+support.SendResult in 
+org.springframework.ka
+fka.support match
+C:\Users\SURYA KANT PA
+NDEY\.gemini\antigravi
+ty\playground\vector-s
+kylab\src\test\java\co
+m\skylab\kafka\core\As
+yncKafkaProducerServic
+eTest.java:107: 
+error: reference to 
+SendResult is 
+ambiguous
+        
+SendResult<String, 
+Object> 
+mockSendResult = creat
+eMockSendResult(topic,
+ 0, 102L, key, value);
+        ^
+  both record com.skyl
+ab.kafka.model.SendRes
+ult in com.skylab.kafk
+a.model and class org.
+springframework.kafka.
+support.SendResult in 
+org.springframework.ka
+fka.support match
+C:\Users\SURYA KANT PA
+NDEY\.gemini\antigravi
+ty\playground\vector-s
+kylab\src\test\java\co
+m\skylab\kafka\core\As
+yncKafkaProducerServic
+eTest.java:108: 
+error: reference to 
+SendResult is 
+ambiguous
+        CompletableFut
+ure<SendResult<String,
+ Object>> future = Com
+pletableFuture.complet
+edFuture(mockSendResul
+t);
+                      
+    ^
+  both record com.skyl
+ab.kafka.model.SendRes
+ult in com.skylab.kafk
+a.model and class org.
+springframework.kafka.
+support.SendResult in 
+org.springframework.ka
+fka.support match
+C:\Users\SURYA KANT PA
+NDEY\.gemini\antigravi
+ty\playground\vector-s
+kylab\src\test\java\co
+m\skylab\kafka\core\As
+yncKafkaProducerServic
+eTest.java:130: 
+error: reference to 
+SendResult is 
+ambiguous
+        
+SendResult<String, 
+Object> 
+mockSendResult = creat
+eMockSendResult(topic,
+ 0, 103L, key, 
+payload);
+        ^
+  both record com.skyl
+ab.kafka.model.SendRes
+ult in com.skylab.kafk
+a.model and class org.
+springframework.kafka.
+support.SendResult in 
+org.springframework.ka
+fka.support match
+C:\Users\SURYA KANT PA
+NDEY\.gemini\antigravi
+ty\playground\vector-s
+kylab\src\test\java\co
+m\skylab\kafka\core\As
+yncKafkaProducerServic
+eTest.java:131: 
+error: reference to 
+SendResult is 
+ambiguous
+        CompletableFut
+ure<SendResult<String,
+ Object>> future = Com
+pletableFuture.complet
+edFuture(mockSendResul
+t);
+                      
+    ^
+  both record com.skyl
+ab.kafka.model.SendRes
+ult in com.skylab.kafk
+a.model and class org.
+springframework.kafka.
+support.SendResult in 
+org.springframework.ka
+fka.support match
+C:\Users\SURYA KANT PA
+NDEY\.gemini\antigravi
+ty\playground\vector-s
+kylab\src\test\java\co
+m\skylab\kafka\core\As
+yncKafkaProducerServic
+eTest.java:154: 
+error: reference to 
+SendResult is 
+ambiguous
+            
+SendResult<String, 
+Object> 
+mockSendResult = creat
+eMockSendResult(topic,
+ 0, 100L + i, null, 
+values.get(i));
+            ^
+  both record com.skyl
+ab.kafka.model.SendRes
+ult in com.skylab.kafk
+a.model and class org.
+springframework.kafka.
+support.SendResult in 
+org.springframework.ka
+fka.support match
+C:\Users\SURYA KANT PA
+NDEY\.gemini\antigravi
+ty\playground\vector-s
+kylab\src\test\java\co
+m\skylab\kafka\core\As
+yncKafkaProducerServic
+eTest.java:155: 
+error: reference to 
+SendResult is 
+ambiguous
+            Completabl
+eFuture<SendResult<Str
+ing, Object>> future 
+= CompletableFuture.co
+mpletedFuture(mockSend
+Result);
+                      
+        ^
+  both record com.skyl
+ab.kafka.model.SendRes
+ult in com.skylab.kafk
+a.model and class org.
+springframework.kafka.
+support.SendResult in 
+org.springframework.ka
+fka.support match
+C:\Users\SURYA KANT PA
+NDEY\.gemini\antigravi
+ty\playground\vector-s
+kylab\src\test\java\co
+m\skylab\kafka\core\As
+yncKafkaProducerServic
+eTest.java:175: 
+error: reference to 
+SendResult is 
+ambiguous
+        CompletableFut
+ure<SendResult<String,
+ Object>> future = 
+new 
+CompletableFuture<>();
+                      
+    ^
+  both record com.skyl
+ab.kafka.model.SendRes
+ult in com.skylab.kafk
+a.model and class org.
+springframework.kafka.
+support.SendResult in 
+org.springframework.ka
+fka.support match
+C:\Users\SURYA KANT PA
+NDEY\.gemini\antigravi
+ty\playground\vector-s
+kylab\src\test\java\co
+m\skylab\kafka\core\As
+yncKafkaProducerServic
+eTest.java:198: 
+error: reference to 
+SendResult is 
+ambiguous
+        
+SendResult<String, 
+Object> 
+mockSendResult = creat
+eMockSendResult(topic,
+ partition, 104L, 
+key, value);
+        ^
+  both record com.skyl
+ab.kafka.model.SendRes
+ult in com.skylab.kafk
+a.model and class org.
+springframework.kafka.
+support.SendResult in 
+org.springframework.ka
+fka.support match
+C:\Users\SURYA KANT PA
+NDEY\.gemini\antigravi
+ty\playground\vector-s
+kylab\src\test\java\co
+m\skylab\kafka\core\As
+yncKafkaProducerServic
+eTest.java:199: 
+error: reference to 
+SendResult is 
+ambiguous
+        CompletableFut
+ure<SendResult<String,
+ Object>> future = Com
+pletableFuture.complet
+edFuture(mockSendResul
+t);
+                      
+    ^
+  both record com.skyl
+ab.kafka.model.SendRes
+ult in com.skylab.kafk
+a.model and class org.
+springframework.kafka.
+support.SendResult in 
+org.springframework.ka
+fka.support match
+C:\Users\SURYA KANT PA
+NDEY\.gemini\antigravi
+ty\playground\vector-s
+kylab\src\test\java\co
+m\skylab\kafka\core\As
+yncKafkaProducerServic
+eTest.java:220: 
+error: reference to 
+SendResult is 
+ambiguous
+        
+SendResult<String, 
+Object> 
+mockSendResult = creat
+eMockSendResult(topic,
+ 0, 105L, key, value);
+        ^
+  both record com.skyl
+ab.kafka.model.SendRes
+ult in com.skylab.kafk
+a.model and class org.
+springframework.kafka.
+support.SendResult in 
+org.springframework.ka
+fka.support match
+C:\Users\SURYA KANT PA
+NDEY\.gemini\antigravi
+ty\playground\vector-s
+kylab\src\test\java\co
+m\skylab\kafka\core\As
+yncKafkaProducerServic
+eTest.java:221: 
+error: reference to 
+SendResult is 
+ambiguous
+        CompletableFut
+ure<SendResult<String,
+ Object>> future = Com
+pletableFuture.complet
+edFuture(mockSendResul
+t);
+                      
+    ^
+  both record com.skyl
+ab.kafka.model.SendRes
+ult in com.skylab.kafk
+a.model and class org.
+springframework.kafka.
+support.SendResult in 
+org.springframework.ka
+fka.support match
+C:\Users\SURYA KANT PA
+NDEY\.gemini\antigravi
+ty\playground\vector-s
+kylab\src\test\java\co
+m\skylab\kafka\core\As
+yncKafkaProducerServic
+eTest.java:250: 
+error: incompatible 
+types: possible lossy 
+conversion from long 
+to int
+                0L, 
+offset, System.current
+TimeMillis(),
+                    ^
+C:\Users\SURYA KANT PA
+NDEY\.gemini\antigravi
+ty\playground\vector-s
+kylab\src\test\java\co
+m\skylab\kafka\core\As
+yncKafkaProducerServic
+eTest.java:255: 
+error: reference to 
+SendResult is 
+ambiguous
+        return new 
+SendResult<>(record, 
+metadata);
+                   ^
+  both record com.skyl
+ab.kafka.model.SendRes
+ult in com.skylab.kafk
+a.model and class org.
+springframework.kafka.
+support.SendResult in 
+org.springframework.ka
+fka.support match
+Note: C:\Users\SURYA 
+KANT PANDEY\.gemini\an
+tigravity\playground\v
+ector-skylab\src\test\
+java\com\skylab\kafka\
+core\AsyncKafkaProduce
+rServiceTest.java 
+uses unchecked or 
+unsafe operations.
+Note: Recompile with 
+-Xlint:unchecked for 
+details.
+Note: Some messages 
+have been simplified; 
+recompile with 
+-Xdiags:verbose to 
+get full output
+19 errors
+
+> Task :compileTestJava FAILED
+
+[Incubating] Problems report is available at: file:///C:/Users/SURYA%20KANT%20PANDEY/.gemini/antigravity/playground/vector-skylab/build/reports/problems/problems-report.html
+
+FAILURE: Build failed 
+with an exception.
+
+* What went wrong:
+Execution failed for 
+task 
+':compileTestJava'.
+> Compilation failed; 
+see the compiler 
+output below.
+  C:\Users\SURYA KANT 
+PANDEY\.gemini\antigra
+vity\playground\vector
+-skylab\src\test\java\
+com\skylab\kafka\core\
+AsyncKafkaProducerServ
+iceTest.java:17: 
+error: a type with 
+the same simple name 
+is already defined by 
+the 
+single-type-import of 
+SendResult
+  import org.springfra
+mework.kafka.support.S
+endResult;
+  ^
+  C:\Users\SURYA KANT 
+PANDEY\.gemini\antigra
+vity\playground\vector
+-skylab\src\test\java\
+com\skylab\kafka\core\
+AsyncKafkaProducerServ
+iceTest.java:245: 
+error: reference to 
+SendResult is 
+ambiguous
+      private 
+SendResult<String, 
+Object> 
+createMockSendResult(
+              ^
+    both record com.sk
+ylab.kafka.model.SendR
+esult in com.skylab.ka
+fka.model and class or
+g.springframework.kafk
+a.support.SendResult 
+in org.springframework
+.kafka.support match
+  C:\Users\SURYA KANT 
+PANDEY\.gemini\antigra
+vity\playground\vector
+-skylab\src\test\java\
+com\skylab\kafka\core\
+AsyncKafkaProducerServ
+iceTest.java:62: 
+error: reference to 
+SendResult is 
+ambiguous
+          
+SendResult<String, 
+Object> 
+mockSendResult = creat
+eMockSendResult(topic,
+ 0, 100L, key, value);
+          ^
+    both record com.sk
+ylab.kafka.model.SendR
+esult in com.skylab.ka
+fka.model and class or
+g.springframework.kafk
+a.support.SendResult 
+in org.springframework
+.kafka.support match
+  C:\Users\SURYA KANT 
+PANDEY\.gemini\antigra
+vity\playground\vector
+-skylab\src\test\java\
+com\skylab\kafka\core\
+AsyncKafkaProducerServ
+iceTest.java:63: 
+error: reference to 
+SendResult is 
+ambiguous
+          CompletableF
+uture<SendResult<Strin
+g, Object>> future = C
+ompletableFuture.compl
+etedFuture(mockSendRes
+ult);
+                      
+      ^
+    both record com.sk
+ylab.kafka.model.SendR
+esult in com.skylab.ka
+fka.model and class or
+g.springframework.kafk
+a.support.SendResult 
+in org.springframework
+.kafka.support match
+  C:\Users\SURYA KANT 
+PANDEY\.gemini\antigra
+vity\playground\vector
+-skylab\src\test\java\
+com\skylab\kafka\core\
+AsyncKafkaProducerServ
+iceTest.java:84: 
+error: reference to 
+SendResult is 
+ambiguous
+          
+SendResult<String, 
+Object> 
+mockSendResult = creat
+eMockSendResult(topic,
+ 0, 101L, null, 
+value);
+          ^
+    both record com.sk
+ylab.kafka.model.SendR
+esult in com.skylab.ka
+fka.model and class or
+g.springframework.kafk
+a.support.SendResult 
+in org.springframework
+.kafka.support match
+  C:\Users\SURYA KANT 
+PANDEY\.gemini\antigra
+vity\playground\vector
+-skylab\src\test\java\
+com\skylab\kafka\core\
+AsyncKafkaProducerServ
+iceTest.java:85: 
+error: reference to 
+SendResult is 
+ambiguous
+          CompletableF
+uture<SendResult<Strin
+g, Object>> future = C
+ompletableFuture.compl
+etedFuture(mockSendRes
+ult);
+                      
+      ^
+    both record com.sk
+ylab.kafka.model.SendR
+esult in com.skylab.ka
+fka.model and class or
+g.springframework.kafk
+a.support.SendResult 
+in org.springframework
+.kafka.support match
+  C:\Users\SURYA KANT 
+PANDEY\.gemini\antigra
+vity\playground\vector
+-skylab\src\test\java\
+com\skylab\kafka\core\
+AsyncKafkaProducerServ
+iceTest.java:107: 
+error: reference to 
+SendResult is 
+ambiguous
+          
+SendResult<String, 
+Object> 
+mockSendResult = creat
+eMockSendResult(topic,
+ 0, 102L, key, value);
+          ^
+    both record com.sk
+ylab.kafka.model.SendR
+esult in com.skylab.ka
+fka.model and class or
+g.springframework.kafk
+a.support.SendResult 
+in org.springframework
+.kafka.support match
+  C:\Users\SURYA KANT 
+PANDEY\.gemini\antigra
+vity\playground\vector
+-skylab\src\test\java\
+com\skylab\kafka\core\
+AsyncKafkaProducerServ
+iceTest.java:108: 
+error: reference to 
+SendResult is 
+ambiguous
+          CompletableF
+uture<SendResult<Strin
+g, Object>> future = C
+ompletableFuture.compl
+etedFuture(mockSendRes
+ult);
+                      
+      ^
+    both record com.sk
+ylab.kafka.model.SendR
+esult in com.skylab.ka
+fka.model and class or
+g.springframework.kafk
+a.support.SendResult 
+in org.springframework
+.kafka.support match
+  C:\Users\SURYA KANT 
+PANDEY\.gemini\antigra
+vity\playground\vector
+-skylab\src\test\java\
+com\skylab\kafka\core\
+AsyncKafkaProducerServ
+iceTest.java:130: 
+error: reference to 
+SendResult is 
+ambiguous
+          
+SendResult<String, 
+Object> 
+mockSendResult = creat
+eMockSendResult(topic,
+ 0, 103L, key, 
+payload);
+          ^
+    both record com.sk
+ylab.kafka.model.SendR
+esult in com.skylab.ka
+fka.model and class or
+g.springframework.kafk
+a.support.SendResult 
+in org.springframework
+.kafka.support match
+  C:\Users\SURYA KANT 
+PANDEY\.gemini\antigra
+vity\playground\vector
+-skylab\src\test\java\
+com\skylab\kafka\core\
+AsyncKafkaProducerServ
+iceTest.java:131: 
+error: reference to 
+SendResult is 
+ambiguous
+          CompletableF
+uture<SendResult<Strin
+g, Object>> future = C
+ompletableFuture.compl
+etedFuture(mockSendRes
+ult);
+                      
+      ^
+    both record com.sk
+ylab.kafka.model.SendR
+esult in com.skylab.ka
+fka.model and class or
+g.springframework.kafk
+a.support.SendResult 
+in org.springframework
+.kafka.support match
+  C:\Users\SURYA KANT 
+PANDEY\.gemini\antigra
+vity\playground\vector
+-skylab\src\test\java\
+com\skylab\kafka\core\
+AsyncKafkaProducerServ
+iceTest.java:154: 
+error: reference to 
+SendResult is 
+ambiguous
+              
+SendResult<String, 
+Object> 
+mockSendResult = creat
+eMockSendResult(topic,
+ 0, 100L + i, null, 
+values.get(i));
+              ^
+    both record com.sk
+ylab.kafka.model.SendR
+esult in com.skylab.ka
+fka.model and class or
+g.springframework.kafk
+a.support.SendResult 
+in org.springframework
+.kafka.support match
+  C:\Users\SURYA KANT 
+PANDEY\.gemini\antigra
+vity\playground\vector
+-skylab\src\test\java\
+com\skylab\kafka\core\
+AsyncKafkaProducerServ
+iceTest.java:155: 
+error: reference to 
+SendResult is 
+ambiguous
+              Completa
+bleFuture<SendResult<S
+tring, Object>> 
+future = CompletableFu
+ture.completedFuture(m
+ockSendResult);
+                      
+          ^
+    both record com.sk
+ylab.kafka.model.SendR
+esult in com.skylab.ka
+fka.model and class or
+g.springframework.kafk
+a.support.SendResult 
+in org.springframework
+.kafka.support match
+  C:\Users\SURYA KANT 
+PANDEY\.gemini\antigra
+vity\playground\vector
+-skylab\src\test\java\
+com\skylab\kafka\core\
+AsyncKafkaProducerServ
+iceTest.java:175: 
+error: reference to 
+SendResult is 
+ambiguous
+          CompletableF
+uture<SendResult<Strin
+g, Object>> future = 
+new 
+CompletableFuture<>();
+                      
+      ^
+    both record com.sk
+ylab.kafka.model.SendR
+esult in com.skylab.ka
+fka.model and class or
+g.springframework.kafk
+a.support.SendResult 
+in org.springframework
+.kafka.support match
+  C:\Users\SURYA KANT 
+PANDEY\.gemini\antigra
+vity\playground\vector
+-skylab\src\test\java\
+com\skylab\kafka\core\
+AsyncKafkaProducerServ
+iceTest.java:198: 
+error: reference to 
+SendResult is 
+ambiguous
+          
+SendResult<String, 
+Object> 
+mockSendResult = creat
+eMockSendResult(topic,
+ partition, 104L, 
+key, value);
+          ^
+    both record com.sk
+ylab.kafka.model.SendR
+esult in com.skylab.ka
+fka.model and class or
+g.springframework.kafk
+a.support.SendResult 
+in org.springframework
+.kafka.support match
+  C:\Users\SURYA KANT 
+PANDEY\.gemini\antigra
+vity\playground\vector
+-skylab\src\test\java\
+com\skylab\kafka\core\
+AsyncKafkaProducerServ
+iceTest.java:199: 
+error: reference to 
+SendResult is 
+ambiguous
+          CompletableF
+uture<SendResult<Strin
+g, Object>> future = C
+ompletableFuture.compl
+etedFuture(mockSendRes
+ult);
+                      
+      ^
+    both record com.sk
+ylab.kafka.model.SendR
+esult in com.skylab.ka
+fka.model and class or
+g.springframework.kafk
+a.support.SendResult 
+in org.springframework
+.kafka.support match
+  C:\Users\SURYA KANT 
+PANDEY\.gemini\antigra
+vity\playground\vector
+-skylab\src\test\java\
+com\skylab\kafka\core\
+AsyncKafkaProducerServ
+iceTest.java:220: 
+error: reference to 
+SendResult is 
+ambiguous
+          
+SendResult<String, 
+Object> 
+mockSendResult = creat
+eMockSendResult(topic,
+ 0, 105L, key, value);
+          ^
+    both record com.sk
+ylab.kafka.model.SendR
+esult in com.skylab.ka
+fka.model and class or
+g.springframework.kafk
+a.support.SendResult 
+in org.springframework
+.kafka.support match
+  C:\Users\SURYA KANT 
+PANDEY\.gemini\antigra
+vity\playground\vector
+-skylab\src\test\java\
+com\skylab\kafka\core\
+AsyncKafkaProducerServ
+iceTest.java:221: 
+error: reference to 
+SendResult is 
+ambiguous
+          CompletableF
+uture<SendResult<Strin
+g, Object>> future = C
+ompletableFuture.compl
+etedFuture(mockSendRes
+ult);
+                      
+      ^
+    both record com.sk
+ylab.kafka.model.SendR
+esult in com.skylab.ka
+fka.model and class or
+g.springframework.kafk
+a.support.SendResult 
+in org.springframework
+.kafka.support match
+  C:\Users\SURYA KANT 
+PANDEY\.gemini\antigra
+vity\playground\vector
+-skylab\src\test\java\
+com\skylab\kafka\core\
+AsyncKafkaProducerServ
+iceTest.java:255: 
+error: reference to 
+SendResult is 
+ambiguous
+          return new 
+SendResult<>(record, 
+metadata);
+                     ^
+    both record com.sk
+ylab.kafka.model.SendR
+esult in com.skylab.ka
+fka.model and class or
+g.springframework.kafk
+a.support.SendResult 
+in org.springframework
+.kafka.support match
+  C:\Users\SURYA KANT 
+PANDEY\.gemini\antigra
+vity\playground\vector
+-skylab\src\test\java\
+com\skylab\kafka\core\
+AsyncKafkaProducerServ
+iceTest.java:250: 
+error: incompatible 
+types: possible lossy 
+conversion from long 
+to int
+                  0L, 
+offset, System.current
+TimeMillis(),
+                      
+^
+  Note: 
+C:\Users\SURYA KANT PA
+NDEY\.gemini\antigravi
+ty\playground\vector-s
+kylab\src\test\java\co
+m\skylab\kafka\core\As
+yncKafkaProducerServic
+eTest.java uses 
+unchecked or unsafe 
+operations.
+  Note: Recompile 
+with -Xlint:unchecked 
+for details.
+  Note: Some messages 
+have been simplified; 
+recompile with 
+-Xdiags:verbose to 
+get full output
+  19 errors
+
+* Try:
+> Check your code and 
+dependencies to fix 
+the compilation 
+error(s)
+> Run with --scan to 
+get full insights 
+from a Build Scan 
+(powered by 
+Develocity).
+
+BUILD FAILED in 9s
+3 actionable tasks: 1 executed, 2 up-to-date

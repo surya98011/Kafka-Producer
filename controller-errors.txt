@@ -1,0 +1,306 @@
+﻿
+> Task :compileJava FAILED
+gradle : 
+C:\Users\SURYA KANT PA
+NDEY\.gemini\antigravi
+ty\playground\vector-s
+kylab\src\main\java\co
+m\skylab\kafka\control
+ler\KafkaTestControlle
+r.java:101: error: 
+incompatible types: Co
+mpletableFuture<Respon
+seEntity<Map<String,IN
+T#1>>> cannot be 
+converted to Completab
+leFuture<ResponseEntit
+y<Map<String,Object>>>
+At line:1 char:142
++ ... .1\bin;$env:JAVA
+_HOME\bin;$env:PATH"; 
+gradle compileJava 
+2>&1 | Out-F ...
++                     
+                      
+~~~~~~~~~~~~~~~~~~~~~~
+~
+    + CategoryInfo    
+          : NotSpeci  
+  fied: (C:\Users\S   
+ URYA ...tring,Obj    
+ect>>>:String) []    
+, RemoteException
+    + FullyQualifiedE 
+   rrorId : NativeCo  
+  mmandError
+ 
+                
+.exceptionally(ex -> {
+                      
+        ^
+  where INT#1,INT#2 
+are intersection 
+types:
+    INT#1 extends Obje
+ct,Serializable,Compar
+able<? extends INT#2>,
+Constable,ConstantDesc
+    INT#2 extends Obje
+ct,Serializable,Compar
+able<?>,Constable,Cons
+tantDesc
+C:\Users\SURYA KANT PA
+NDEY\.gemini\antigravi
+ty\playground\vector-s
+kylab\src\main\java\co
+m\skylab\kafka\control
+ler\KafkaTestControlle
+r.java:199: error: 
+incompatible types: Co
+mpletableFuture<Respon
+seEntity<Map<String,IN
+T#1>>> cannot be 
+converted to Completab
+leFuture<ResponseEntit
+y<Map<String,Object>>>
+                
+.exceptionally(ex -> R
+esponseEntity.internal
+ServerError().body(Map
+.of(
+                      
+        ^
+  where INT#1,INT#2 
+are intersection 
+types:
+    INT#1 extends Obje
+ct,Serializable,Compar
+able<? extends INT#2>,
+Constable,ConstantDesc
+    INT#2 extends Obje
+ct,Serializable,Compar
+able<?>,Constable,Cons
+tantDesc
+C:\Users\SURYA KANT PA
+NDEY\.gemini\antigravi
+ty\playground\vector-s
+kylab\src\main\java\co
+m\skylab\kafka\control
+ler\KafkaTestControlle
+r.java:247: error: 
+incompatible types: Co
+mpletableFuture<Respon
+seEntity<? extends 
+Map<String,? extends 
+INT#1>>> cannot be 
+converted to Completab
+leFuture<ResponseEntit
+y<Map<String,Object>>>
+                
+.exceptionally(ex -> R
+esponseEntity.internal
+ServerError().body(Map
+.of(
+                      
+        ^
+  where INT#1,INT#2 
+are intersection 
+types:
+    INT#1 extends Obje
+ct,Serializable,Compar
+able<? extends INT#2>,
+Constable,ConstantDesc
+    INT#2 extends Obje
+ct,Serializable,Compar
+able<?>,Constable,Cons
+tantDesc
+C:\Users\SURYA KANT PA
+NDEY\.gemini\antigravi
+ty\playground\vector-s
+kylab\src\main\java\co
+m\skylab\kafka\control
+ler\KafkaTestControlle
+r.java:284: error: 
+incompatible types: Co
+mpletableFuture<Respon
+seEntity<Map<String,IN
+T#1>>> cannot be 
+converted to Completab
+leFuture<ResponseEntit
+y<Map<String,Object>>>
+                
+.exceptionally(ex -> R
+esponseEntity.internal
+ServerError().body(Map
+.of(
+                      
+        ^
+  where INT#1,INT#2 
+are intersection 
+types:
+    INT#1 extends Obje
+ct,Serializable,Compar
+able<? extends INT#2>,
+Constable,ConstantDesc
+    INT#2 extends Obje
+ct,Serializable,Compar
+able<?>,Constable,Cons
+tantDesc
+4 errors
+
+[Incubating] Problems report is available at: file:///C:/Users/SURYA%20KANT%20PANDEY/.gemini/antigravity/playground/vector-skylab/build/reports/problems/problems-report.html
+
+FAILURE: Build failed 
+with an exception.
+
+* What went wrong:
+Execution failed for 
+task ':compileJava'.
+> Compilation failed; 
+see the compiler 
+output below.
+  C:\Users\SURYA KANT 
+PANDEY\.gemini\antigra
+vity\playground\vector
+-skylab\src\main\java\
+com\skylab\kafka\contr
+oller\KafkaTestControl
+ler.java:101: error: 
+incompatible types: Co
+mpletableFuture<Respon
+seEntity<Map<String,IN
+T#1>>> cannot be 
+converted to Completab
+leFuture<ResponseEntit
+y<Map<String,Object>>>
+                  
+.exceptionally(ex -> {
+                      
+          ^
+    where INT#1,INT#2 
+are intersection 
+types:
+      INT#1 extends Ob
+ject,Serializable,Comp
+arable<? extends INT#2
+>,Constable,ConstantDe
+sc
+      INT#2 extends Ob
+ject,Serializable,Comp
+arable<?>,Constable,Co
+nstantDesc
+  C:\Users\SURYA KANT 
+PANDEY\.gemini\antigra
+vity\playground\vector
+-skylab\src\main\java\
+com\skylab\kafka\contr
+oller\KafkaTestControl
+ler.java:199: error: 
+incompatible types: Co
+mpletableFuture<Respon
+seEntity<Map<String,IN
+T#1>>> cannot be 
+converted to Completab
+leFuture<ResponseEntit
+y<Map<String,Object>>>
+                  
+.exceptionally(ex -> R
+esponseEntity.internal
+ServerError().body(Map
+.of(
+                      
+          ^
+    where INT#1,INT#2 
+are intersection 
+types:
+      INT#1 extends Ob
+ject,Serializable,Comp
+arable<? extends INT#2
+>,Constable,ConstantDe
+sc
+      INT#2 extends Ob
+ject,Serializable,Comp
+arable<?>,Constable,Co
+nstantDesc
+  C:\Users\SURYA KANT 
+PANDEY\.gemini\antigra
+vity\playground\vector
+-skylab\src\main\java\
+com\skylab\kafka\contr
+oller\KafkaTestControl
+ler.java:247: error: 
+incompatible types: Co
+mpletableFuture<Respon
+seEntity<? extends 
+Map<String,? extends 
+INT#1>>> cannot be 
+converted to Completab
+leFuture<ResponseEntit
+y<Map<String,Object>>>
+                  
+.exceptionally(ex -> R
+esponseEntity.internal
+ServerError().body(Map
+.of(
+                      
+          ^
+    where INT#1,INT#2 
+are intersection 
+types:
+      INT#1 extends Ob
+ject,Serializable,Comp
+arable<? extends INT#2
+>,Constable,ConstantDe
+sc
+      INT#2 extends Ob
+ject,Serializable,Comp
+arable<?>,Constable,Co
+nstantDesc
+  C:\Users\SURYA KANT 
+PANDEY\.gemini\antigra
+vity\playground\vector
+-skylab\src\main\java\
+com\skylab\kafka\contr
+oller\KafkaTestControl
+ler.java:284: error: 
+incompatible types: Co
+mpletableFuture<Respon
+seEntity<Map<String,IN
+T#1>>> cannot be 
+converted to Completab
+leFuture<ResponseEntit
+y<Map<String,Object>>>
+                  
+.exceptionally(ex -> R
+esponseEntity.internal
+ServerError().body(Map
+.of(
+                      
+          ^
+    where INT#1,INT#2 
+are intersection 
+types:
+      INT#1 extends Ob
+ject,Serializable,Comp
+arable<? extends INT#2
+>,Constable,ConstantDe
+sc
+      INT#2 extends Ob
+ject,Serializable,Comp
+arable<?>,Constable,Co
+nstantDesc
+  4 errors
+
+* Try:
+> Check your code and 
+dependencies to fix 
+the compilation 
+error(s)
+> Run with --scan to 
+get full insights 
+from a Build Scan 
+(powered by 
+Develocity).
+
+BUILD FAILED in 5s
+1 actionable task: 1 executed

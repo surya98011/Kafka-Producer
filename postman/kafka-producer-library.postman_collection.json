@@ -1,0 +1,321 @@
+{
+	"info": {
+		"_postman_id": "kafka-producer-library-collection",
+		"name": "Kafka Producer Library",
+		"description": "Test collection for Kafka Producer Library - High-throughput, scalable Kafka producer with Java 21 Virtual Threads",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"variable": [
+		{
+			"key": "baseUrl",
+			"value": "http://localhost:8080",
+			"type": "string"
+		},
+		{
+			"key": "defaultTopic",
+			"value": "test-events",
+			"type": "string"
+		}
+	],
+	"item": [
+		{
+			"name": "Health & Status",
+			"item": [
+				{
+					"name": "Health Check",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/api/kafka/health",
+							"host": ["{{baseUrl}}"],
+							"path": ["api", "kafka", "health"]
+						},
+						"description": "Quick health check for Kafka connectivity and service status."
+					}
+				},
+				{
+					"name": "Actuator Health",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/actuator/health",
+							"host": ["{{baseUrl}}"],
+							"path": ["actuator", "health"]
+						},
+						"description": "Spring Boot Actuator health endpoint with Kafka status."
+					}
+				},
+				{
+					"name": "Prometheus Metrics",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/actuator/prometheus",
+							"host": ["{{baseUrl}}"],
+							"path": ["actuator", "prometheus"]
+						},
+						"description": "Prometheus metrics for monitoring dashboards."
+					}
+				}
+			]
+		},
+		{
+			"name": "1. Simple Publish (Fire & Forget)",
+			"item": [
+				{
+					"name": "Simple Publish",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"topic\": \"{{defaultTopic}}\",\n    \"eventType\": \"ORDER_CREATED\",\n    \"data\": {\n        \"orderId\": \"ORD-12345\",\n        \"customerId\": \"CUST-001\",\n        \"amount\": 299.99,\n        \"items\": [\"item1\", \"item2\"]\n    }\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/kafka/simple",
+							"host": ["{{baseUrl}}"],
+							"path": ["api", "kafka", "simple"]
+						},
+						"description": "Fire-and-forget message publishing. Returns immediately without waiting for Kafka acknowledgement. Best for high-throughput, non-critical events."
+					}
+				}
+			]
+		},
+		{
+			"name": "2. Async Publish (With Acknowledgement)",
+			"item": [
+				{
+					"name": "Async Publish",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"topic\": \"{{defaultTopic}}\",\n    \"eventType\": \"PAYMENT_PROCESSED\",\n    \"data\": {\n        \"paymentId\": \"PAY-67890\",\n        \"orderId\": \"ORD-12345\",\n        \"amount\": 299.99,\n        \"status\": \"COMPLETED\"\n    }\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/kafka/async",
+							"host": ["{{baseUrl}}"],
+							"path": ["api", "kafka", "async"]
+						},
+						"description": "Asynchronous message publishing with Kafka acknowledgement. Returns partition, offset, and latency after successful write. Best for important events requiring confirmation."
+					}
+				}
+			]
+		},
+		{
+			"name": "3. Publish with Headers",
+			"item": [
+				{
+					"name": "Publish with Headers",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"topic\": \"{{defaultTopic}}\",\n    \"eventType\": \"NOTIFICATION_SENT\",\n    \"priority\": \"high\",\n    \"data\": {\n        \"userId\": \"USER-001\",\n        \"message\": \"Your order has been shipped!\",\n        \"channel\": \"email\"\n    }\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/kafka/with-headers",
+							"host": ["{{baseUrl}}"],
+							"path": ["api", "kafka", "with-headers"]
+						},
+						"description": "Message publishing with custom Kafka headers. Headers include correlation-id for tracing, source, content-type, and priority. Useful for distributed tracing and message routing."
+					}
+				}
+			]
+		},
+		{
+			"name": "4. Batch Publish",
+			"item": [
+				{
+					"name": "Batch Publish (10 messages)",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"topic\": \"{{defaultTopic}}\",\n    \"eventType\": \"METRICS_BATCH\",\n    \"count\": 10,\n    \"data\": {\n        \"source\": \"sensor-001\",\n        \"type\": \"temperature\"\n    }\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/kafka/batch",
+							"host": ["{{baseUrl}}"],
+							"path": ["api", "kafka", "batch"]
+						},
+						"description": "Batch message publishing for high throughput. Sends multiple messages efficiently. Returns batch statistics including duration and throughput."
+					}
+				},
+				{
+					"name": "Batch Publish (100 messages)",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"topic\": \"{{defaultTopic}}\",\n    \"eventType\": \"BULK_EVENTS\",\n    \"count\": 100,\n    \"data\": {\n        \"source\": \"batch-processor\",\n        \"type\": \"audit-log\"\n    }\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/kafka/batch",
+							"host": ["{{baseUrl}}"],
+							"path": ["api", "kafka", "batch"]
+						},
+						"description": "Larger batch publish test with 100 messages."
+					}
+				}
+			]
+		},
+		{
+			"name": "5. Resilient Publish",
+			"item": [
+				{
+					"name": "Resilient Publish (Retry + CB + DLQ)",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"topic\": \"critical-events\",\n    \"eventType\": \"CRITICAL_ALERT\",\n    \"data\": {\n        \"alertId\": \"ALERT-001\",\n        \"severity\": \"HIGH\",\n        \"message\": \"System threshold exceeded\",\n        \"source\": \"monitoring-service\"\n    }\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/kafka/resilient",
+							"host": ["{{baseUrl}}"],
+							"path": ["api", "kafka", "resilient"]
+						},
+						"description": "Full resilience publishing:\n- Automatic retry with exponential backoff\n- Circuit breaker to prevent cascade failures\n- Dead Letter Queue for failed messages\n\nBest for critical events that must not be lost."
+					}
+				}
+			]
+		},
+		{
+			"name": "6. KafkaMessage Wrapper",
+			"item": [
+				{
+					"name": "Publish with KafkaMessage",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"topic\": \"{{defaultTopic}}\",\n    \"eventType\": \"USER_ACTION\",\n    \"data\": {\n        \"userId\": \"USER-001\",\n        \"action\": \"LOGIN\",\n        \"ipAddress\": \"192.168.1.100\"\n    }\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/kafka/message",
+							"host": ["{{baseUrl}}"],
+							"path": ["api", "kafka", "message"]
+						},
+						"description": "Using the KafkaMessage wrapper for structured messages. Includes automatic message ID generation, metadata support, and builder pattern."
+					}
+				}
+			]
+		},
+		{
+			"name": "7. Performance Testing",
+			"item": [
+				{
+					"name": "Throughput Test (1000 messages)",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"topic\": \"throughput-test\",\n    \"count\": 1000\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/kafka/throughput-test",
+							"host": ["{{baseUrl}}"],
+							"path": ["api", "kafka", "throughput-test"]
+						},
+						"description": "Performance test endpoint. Sends 1000 messages and measures throughput (messages/second) and average latency."
+					}
+				},
+				{
+					"name": "Throughput Test (5000 messages)",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"topic\": \"throughput-test\",\n    \"count\": 5000\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/kafka/throughput-test",
+							"host": ["{{baseUrl}}"],
+							"path": ["api", "kafka", "throughput-test"]
+						},
+						"description": "Higher volume throughput test with 5000 messages."
+					}
+				},
+				{
+					"name": "Throughput Test (10000 messages)",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"topic\": \"throughput-test\",\n    \"count\": 10000\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/kafka/throughput-test",
+							"host": ["{{baseUrl}}"],
+							"path": ["api", "kafka", "throughput-test"]
+						},
+						"description": "Maximum volume throughput test with 10000 messages (capped)."
+					}
+				}
+			]
+		}
+	]
+}

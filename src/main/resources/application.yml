@@ -1,0 +1,100 @@
+# Kafka Producer Library Configuration
+# =====================================
+
+spring:
+  application:
+    name: kafka-producer-library
+  
+  # Enable Virtual Threads (Java 21)
+  threads:
+    virtual:
+      enabled: true
+
+  # Jackson Configuration
+  jackson:
+    serialization:
+      write-dates-as-timestamps: false
+    default-property-inclusion: non_null
+
+# =====================================
+# Kafka Producer Configuration
+# =====================================
+kafka:
+  producer:
+    # Bootstrap servers (comma-separated for cluster)
+    bootstrap-servers: ${KAFKA_BOOTSTRAP_SERVERS:localhost:9092}
+    
+    # Performance tuning
+    batch-size: 16384              # 16KB - batch size for sending
+    linger-ms: 5                   # Wait 5ms to accumulate batch
+    buffer-memory: 33554432        # 32MB - total memory for buffering
+    
+    # Durability settings
+    acks: all                      # Wait for all replicas
+    retries: 3                     # Number of retries on failure
+    enable-idempotence: true       # Exactly-once semantics
+    max-in-flight-requests: 5      # Max unacknowledged requests per connection
+    
+    # Compression (lz4 is fastest, snappy is good balance)
+    compression-type: lz4
+    
+    # Timeouts
+    request-timeout-ms: 30000      # Request timeout
+    delivery-timeout-ms: 120000    # Total delivery timeout
+    
+    # Virtual Threads
+    virtual-threads:
+      enabled: true
+    
+    # Retry Configuration
+    retry:
+      max-attempts: 3
+      initial-backoff-ms: 100
+      max-backoff-ms: 10000
+      multiplier: 2.0
+    
+    # Circuit Breaker Configuration
+    circuit-breaker:
+      enabled: true
+      failure-rate-threshold: 50   # Open circuit at 50% failure rate
+      slow-call-rate-threshold: 100
+      slow-call-duration-threshold-ms: 60000
+      sliding-window-size: 10
+      minimum-number-of-calls: 5
+      wait-duration-in-open-state-ms: 30000
+      permitted-number-of-calls-in-half-open-state: 3
+    
+    # Dead Letter Queue
+    dlq:
+      enabled: true
+      topic-suffix: .dlq
+
+# =====================================
+# Actuator & Metrics Configuration
+# =====================================
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics,prometheus
+  endpoint:
+    health:
+      show-details: always
+  metrics:
+    tags:
+      application: ${spring.application.name}
+    export:
+      prometheus:
+        enabled: true
+
+# =====================================
+# Logging Configuration
+# =====================================
+logging:
+  level:
+    root: INFO
+    com.skylab.kafka: DEBUG
+    org.apache.kafka: WARN
+    org.springframework.kafka: INFO
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n"
